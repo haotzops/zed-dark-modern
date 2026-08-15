@@ -1,0 +1,7 @@
+id = "dark-modern"
+name = "Dark Modern"
+version = "0.0.1"
+schema_version = 1
+authors = ["zen1th"]
+description = "github dark modern"
+repository = "https://github.com/haotzops/zed-github-modern"
